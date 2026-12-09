@@ -1,0 +1,1690 @@
+[
+  {
+    "id": "serendipity",
+    "term": "serendipity",
+    "transcription": "/ˌserənˈdɪpəti/",
+    "translation": "счастливая случайность",
+    "example": "Finding this cafe was pure serendipity.",
+    "level": "B2"
+  },
+  {
+    "id": "reluctant",
+    "term": "reluctant",
+    "transcription": "/rɪˈlʌktənt/",
+    "translation": "неохотный, сопротивляющийся",
+    "example": "She was reluctant to ask for help.",
+    "level": "B1"
+  },
+  {
+    "id": "commute",
+    "term": "commute",
+    "transcription": "/kəˈmjuːt/",
+    "translation": "добираться на работу",
+    "example": "I commute by train every morning.",
+    "level": "B1"
+  },
+  {
+    "id": "groceries",
+    "term": "groceries",
+    "transcription": "/ˈɡrəʊsəriz/",
+    "translation": "продукты",
+    "example": "We need to buy groceries after work.",
+    "level": "A2"
+  },
+  {
+    "id": "borrow",
+    "term": "borrow",
+    "transcription": "/ˈbɒrəʊ/",
+    "translation": "брать взаймы",
+    "example": "Can I borrow your pen for a minute?",
+    "level": "A2"
+  },
+  {
+    "id": "appointment",
+    "term": "appointment",
+    "transcription": "/əˈpɔɪntmənt/",
+    "translation": "встреча, приём",
+    "example": "I have a dentist appointment at noon.",
+    "level": "A2"
+  },
+  {
+    "id": "reliable",
+    "term": "reliable",
+    "transcription": "/rɪˈlaɪəbl/",
+    "translation": "надёжный",
+    "example": "He is a reliable teammate on every project.",
+    "level": "B1"
+  },
+  {
+    "id": "overwhelm",
+    "term": "overwhelm",
+    "transcription": "/ˌəʊvəˈwelm/",
+    "translation": "перегружать, захлёстывать",
+    "example": "Too many tasks can overwhelm a small team.",
+    "level": "B2"
+  },
+  {
+    "id": "glance",
+    "term": "glance",
+    "transcription": "/ɡlɑːns/",
+    "translation": "быстрый взгляд",
+    "example": "She took a quick glance at the clock.",
+    "level": "B1"
+  },
+  {
+    "id": "chores",
+    "term": "chores",
+    "transcription": "/tʃɔːz/",
+    "translation": "домашние дела",
+    "example": "We share the chores on weekends.",
+    "level": "A2"
+  },
+  {
+    "id": "bill",
+    "term": "bill",
+    "transcription": "/bɪl/",
+    "translation": "счёт",
+    "example": "The waiter brought the bill after dinner.",
+    "level": "A2"
+  },
+  {
+    "id": "arrive",
+    "term": "arrive",
+    "transcription": "/əˈraɪv/",
+    "translation": "прибывать",
+    "example": "We arrive at the airport two hours early.",
+    "level": "A2"
+  },
+  {
+    "id": "breakfast",
+    "term": "breakfast",
+    "transcription": "/ˈbrekfəst/",
+    "translation": "завтрак",
+    "example": "I make breakfast before the kids wake up.",
+    "level": "A2"
+  },
+  {
+    "id": "busy",
+    "term": "busy",
+    "transcription": "/ˈbɪzi/",
+    "translation": "занятый",
+    "example": "The shop is busy on Saturday mornings.",
+    "level": "A2"
+  },
+  {
+    "id": "careful",
+    "term": "careful",
+    "transcription": "/ˈkeəfl/",
+    "translation": "осторожный",
+    "example": "Be careful with the hot pan.",
+    "level": "A2"
+  },
+  {
+    "id": "cheap",
+    "term": "cheap",
+    "transcription": "/tʃiːp/",
+    "translation": "дешёвый",
+    "example": "This cafe is cheap and always full.",
+    "level": "A2"
+  },
+  {
+    "id": "choose",
+    "term": "choose",
+    "transcription": "/tʃuːz/",
+    "translation": "выбирать",
+    "example": "You can choose any seat by the window.",
+    "level": "A2"
+  },
+  {
+    "id": "clothes",
+    "term": "clothes",
+    "transcription": "/kləʊðz/",
+    "translation": "одежда",
+    "example": "I put the clean clothes in the wardrobe.",
+    "level": "A2"
+  },
+  {
+    "id": "cloudy",
+    "term": "cloudy",
+    "transcription": "/ˈklaʊdi/",
+    "translation": "облачный",
+    "example": "It was cloudy, so we stayed indoors.",
+    "level": "A2"
+  },
+  {
+    "id": "comfortable",
+    "term": "comfortable",
+    "transcription": "/ˈkʌmftəbl/",
+    "translation": "удобный",
+    "example": "These shoes are comfortable for long walks.",
+    "level": "A2"
+  },
+  {
+    "id": "corner",
+    "term": "corner",
+    "transcription": "/ˈkɔːnə/",
+    "translation": "угол",
+    "example": "The pharmacy is on the next corner.",
+    "level": "A2"
+  },
+  {
+    "id": "crowded",
+    "term": "crowded",
+    "transcription": "/ˈkraʊdɪd/",
+    "translation": "многолюдный",
+    "example": "The bus was crowded after work.",
+    "level": "A2"
+  },
+  {
+    "id": "decide",
+    "term": "decide",
+    "transcription": "/dɪˈsaɪd/",
+    "translation": "решать",
+    "example": "We need to decide where to eat.",
+    "level": "A2"
+  },
+  {
+    "id": "delicious",
+    "term": "delicious",
+    "transcription": "/dɪˈlɪʃəs/",
+    "translation": "вкусный",
+    "example": "The soup was simple but delicious.",
+    "level": "A2"
+  },
+  {
+    "id": "dictionary",
+    "term": "dictionary",
+    "transcription": "/ˈdɪkʃənri/",
+    "translation": "словарь",
+    "example": "I check new words in an online dictionary.",
+    "level": "A2"
+  },
+  {
+    "id": "difference",
+    "term": "difference",
+    "transcription": "/ˈdɪfrəns/",
+    "translation": "разница",
+    "example": "The difference between the two plans is small.",
+    "level": "A2"
+  },
+  {
+    "id": "expensive",
+    "term": "expensive",
+    "transcription": "/ɪkˈspensɪv/",
+    "translation": "дорогой",
+    "example": "That restaurant is too expensive for us.",
+    "level": "A2"
+  },
+  {
+    "id": "famous",
+    "term": "famous",
+    "transcription": "/ˈfeɪməs/",
+    "translation": "знаменитый",
+    "example": "The city is famous for its old bridge.",
+    "level": "A2"
+  },
+  {
+    "id": "forget",
+    "term": "forget",
+    "transcription": "/fəˈɡet/",
+    "translation": "забывать",
+    "example": "Don't forget to lock the door.",
+    "level": "A2"
+  },
+  {
+    "id": "friendly",
+    "term": "friendly",
+    "transcription": "/ˈfrendli/",
+    "translation": "дружелюбный",
+    "example": "Our new neighbour is very friendly.",
+    "level": "A2"
+  },
+  {
+    "id": "healthy",
+    "term": "healthy",
+    "transcription": "/ˈhelθi/",
+    "translation": "здоровый",
+    "example": "She keeps a healthy routine with daily walks.",
+    "level": "A2"
+  },
+  {
+    "id": "hobby",
+    "term": "hobby",
+    "transcription": "/ˈhɒbi/",
+    "translation": "хобби",
+    "example": "Photography became my favourite hobby last year.",
+    "level": "A2"
+  },
+  {
+    "id": "hungry",
+    "term": "hungry",
+    "transcription": "/ˈhʌŋɡri/",
+    "translation": "голодный",
+    "example": "I get hungry around three in the afternoon.",
+    "level": "A2"
+  },
+  {
+    "id": "hurry",
+    "term": "hurry",
+    "transcription": "/ˈhʌri/",
+    "translation": "спешить",
+    "example": "We had to hurry to catch the train.",
+    "level": "A2"
+  },
+  {
+    "id": "invite",
+    "term": "invite",
+    "transcription": "/ɪnˈvaɪt/",
+    "translation": "приглашать",
+    "example": "They invited us to dinner on Friday.",
+    "level": "A2"
+  },
+  {
+    "id": "journey",
+    "term": "journey",
+    "transcription": "/ˈdʒɜːni/",
+    "translation": "поездка",
+    "example": "The journey to the coast takes two hours.",
+    "level": "A2"
+  },
+  {
+    "id": "kitchen",
+    "term": "kitchen",
+    "transcription": "/ˈkɪtʃɪn/",
+    "translation": "кухня",
+    "example": "We painted the kitchen a warm yellow.",
+    "level": "A2"
+  },
+  {
+    "id": "laugh",
+    "term": "laugh",
+    "transcription": "/lɑːf/",
+    "translation": "смеяться",
+    "example": "His jokes always make me laugh.",
+    "level": "A2"
+  },
+  {
+    "id": "lend",
+    "term": "lend",
+    "transcription": "/lend/",
+    "translation": "давать взаймы",
+    "example": "Could you lend me your umbrella?",
+    "level": "A2"
+  },
+  {
+    "id": "lonely",
+    "term": "lonely",
+    "transcription": "/ˈləʊnli/",
+    "translation": "одинокий",
+    "example": "He felt lonely during his first week.",
+    "level": "A2"
+  },
+  {
+    "id": "luggage",
+    "term": "luggage",
+    "transcription": "/ˈlʌɡɪdʒ/",
+    "translation": "багаж",
+    "example": "Our luggage arrived after the flight.",
+    "level": "A2"
+  },
+  {
+    "id": "medicine",
+    "term": "medicine",
+    "transcription": "/ˈmedsn/",
+    "translation": "лекарство",
+    "example": "Take this medicine twice a day.",
+    "level": "A2"
+  },
+  {
+    "id": "message",
+    "term": "message",
+    "transcription": "/ˈmesɪdʒ/",
+    "translation": "сообщение",
+    "example": "I left a message on her phone.",
+    "level": "A2"
+  },
+  {
+    "id": "neighbour",
+    "term": "neighbour",
+    "transcription": "/ˈneɪbə/",
+    "translation": "сосед",
+    "example": "Our neighbour waters our plants when we travel.",
+    "level": "A2"
+  },
+  {
+    "id": "noisy",
+    "term": "noisy",
+    "transcription": "/ˈnɔɪzi/",
+    "translation": "шумный",
+    "example": "The street is noisy until midnight.",
+    "level": "A2"
+  },
+  {
+    "id": "opinion",
+    "term": "opinion",
+    "transcription": "/əˈpɪnjən/",
+    "translation": "мнение",
+    "example": "In my opinion, the book is better.",
+    "level": "A2"
+  },
+  {
+    "id": "patient",
+    "term": "patient",
+    "transcription": "/ˈpeɪʃnt/",
+    "translation": "терпеливый",
+    "example": "A good teacher stays patient with beginners.",
+    "level": "A2"
+  },
+  {
+    "id": "polite",
+    "term": "polite",
+    "transcription": "/pəˈlaɪt/",
+    "translation": "вежливый",
+    "example": "It is polite to thank the driver.",
+    "level": "A2"
+  },
+  {
+    "id": "practise",
+    "term": "practise",
+    "transcription": "/ˈpræktɪs/",
+    "translation": "практиковаться",
+    "example": "I practise English for ten minutes daily.",
+    "level": "A2"
+  },
+  {
+    "id": "promise",
+    "term": "promise",
+    "transcription": "/ˈprɒmɪs/",
+    "translation": "обещать",
+    "example": "He promised to call after the meeting.",
+    "level": "A2"
+  },
+  {
+    "id": "queue",
+    "term": "queue",
+    "transcription": "/kjuː/",
+    "translation": "очередь",
+    "example": "There was a long queue at the bakery.",
+    "level": "A2"
+  },
+  {
+    "id": "recipe",
+    "term": "recipe",
+    "transcription": "/ˈresəpi/",
+    "translation": "рецепт",
+    "example": "This recipe needs only five ingredients.",
+    "level": "A2"
+  },
+  {
+    "id": "repair",
+    "term": "repair",
+    "transcription": "/rɪˈpeə/",
+    "translation": "ремонтировать",
+    "example": "They will repair the roof next week.",
+    "level": "A2"
+  },
+  {
+    "id": "reply",
+    "term": "reply",
+    "transcription": "/rɪˈplaɪ/",
+    "translation": "отвечать",
+    "example": "Please reply to my email today.",
+    "level": "A2"
+  },
+  {
+    "id": "save",
+    "term": "save",
+    "transcription": "/seɪv/",
+    "translation": "копить",
+    "example": "I save a little money every month.",
+    "level": "A2"
+  },
+  {
+    "id": "share",
+    "term": "share",
+    "transcription": "/ʃeə/",
+    "translation": "делиться",
+    "example": "We share a flat near the station.",
+    "level": "A2"
+  },
+  {
+    "id": "spend",
+    "term": "spend",
+    "transcription": "/spend/",
+    "translation": "тратить",
+    "example": "We spend Sundays with our grandparents.",
+    "level": "A2"
+  },
+  {
+    "id": "tidy",
+    "term": "tidy",
+    "transcription": "/ˈtaɪdi/",
+    "translation": "убирать",
+    "example": "Please tidy your desk before you leave.",
+    "level": "A2"
+  },
+  {
+    "id": "travel",
+    "term": "travel",
+    "transcription": "/ˈtrævl/",
+    "translation": "путешествовать",
+    "example": "I travel by bus to save money.",
+    "level": "A2"
+  },
+  {
+    "id": "worry",
+    "term": "worry",
+    "transcription": "/ˈwʌri/",
+    "translation": "волноваться",
+    "example": "Don't worry about the small mistake.",
+    "level": "A2"
+  },
+  {
+    "id": "achieve",
+    "term": "achieve",
+    "transcription": "/əˈtʃiːv/",
+    "translation": "достигать",
+    "example": "She worked hard to achieve her goal.",
+    "level": "B1"
+  },
+  {
+    "id": "advice",
+    "term": "advice",
+    "transcription": "/ədˈvaɪs/",
+    "translation": "совет",
+    "example": "He gave me useful advice about the job.",
+    "level": "B1"
+  },
+  {
+    "id": "afford",
+    "term": "afford",
+    "transcription": "/əˈfɔːd/",
+    "translation": "позволить себе",
+    "example": "We cannot afford a new car this year.",
+    "level": "B1"
+  },
+  {
+    "id": "although",
+    "term": "although",
+    "transcription": "/ɔːlˈðəʊ/",
+    "translation": "хотя",
+    "example": "Although it rained, the match continued.",
+    "level": "B1"
+  },
+  {
+    "id": "avoid",
+    "term": "avoid",
+    "transcription": "/əˈvɔɪd/",
+    "translation": "избегать",
+    "example": "Try to avoid heavy traffic in the morning.",
+    "level": "B1"
+  },
+  {
+    "id": "benefit",
+    "term": "benefit",
+    "transcription": "/ˈbenɪfɪt/",
+    "translation": "польза",
+    "example": "Regular exercise has a clear benefit for health.",
+    "level": "B1"
+  },
+  {
+    "id": "brave",
+    "term": "brave",
+    "transcription": "/breɪv/",
+    "translation": "смелый",
+    "example": "It was brave of her to speak first.",
+    "level": "B1"
+  },
+  {
+    "id": "celebrate",
+    "term": "celebrate",
+    "transcription": "/ˈselɪbreɪt/",
+    "translation": "праздновать",
+    "example": "We celebrated his birthday at a small cafe.",
+    "level": "B1"
+  },
+  {
+    "id": "challenge",
+    "term": "challenge",
+    "transcription": "/ˈtʃælɪndʒ/",
+    "translation": "вызов",
+    "example": "Learning to drive was a real challenge.",
+    "level": "B1"
+  },
+  {
+    "id": "compare",
+    "term": "compare",
+    "transcription": "/kəmˈpeə/",
+    "translation": "сравнивать",
+    "example": "Compare the prices before you buy anything.",
+    "level": "B1"
+  },
+  {
+    "id": "complain",
+    "term": "complain",
+    "transcription": "/kəmˈpleɪn/",
+    "translation": "жаловаться",
+    "example": "He complained about the noise from upstairs.",
+    "level": "B1"
+  },
+  {
+    "id": "confident",
+    "term": "confident",
+    "transcription": "/ˈkɒnfɪdənt/",
+    "translation": "уверенный",
+    "example": "She feels confident before every presentation.",
+    "level": "B1"
+  },
+  {
+    "id": "consider",
+    "term": "consider",
+    "transcription": "/kənˈsɪdə/",
+    "translation": "рассматривать",
+    "example": "We are considering a move to the countryside.",
+    "level": "B1"
+  },
+  {
+    "id": "convenient",
+    "term": "convenient",
+    "transcription": "/kənˈviːniənt/",
+    "translation": "удобный",
+    "example": "The new bus stop is convenient for us.",
+    "level": "B1"
+  },
+  {
+    "id": "curious",
+    "term": "curious",
+    "transcription": "/ˈkjʊəriəs/",
+    "translation": "любопытный",
+    "example": "The children were curious about the old map.",
+    "level": "B1"
+  },
+  {
+    "id": "deal",
+    "term": "deal",
+    "transcription": "/diːl/",
+    "translation": "сделка",
+    "example": "We made a fair deal with the seller.",
+    "level": "B1"
+  },
+  {
+    "id": "depend",
+    "term": "depend",
+    "transcription": "/dɪˈpend/",
+    "translation": "зависеть",
+    "example": "Our plans depend on the weather tomorrow.",
+    "level": "B1"
+  },
+  {
+    "id": "describe",
+    "term": "describe",
+    "transcription": "/dɪˈskraɪb/",
+    "translation": "описывать",
+    "example": "Can you describe the man you saw?",
+    "level": "B1"
+  },
+  {
+    "id": "develop",
+    "term": "develop",
+    "transcription": "/dɪˈveləp/",
+    "translation": "развивать",
+    "example": "The team developed a simple booking system.",
+    "level": "B1"
+  },
+  {
+    "id": "effort",
+    "term": "effort",
+    "transcription": "/ˈefət/",
+    "translation": "усилие",
+    "example": "It took real effort to finish the report.",
+    "level": "B1"
+  },
+  {
+    "id": "encourage",
+    "term": "encourage",
+    "transcription": "/ɪnˈkʌrɪdʒ/",
+    "translation": "поощрять",
+    "example": "My parents encouraged me to study abroad.",
+    "level": "B1"
+  },
+  {
+    "id": "environment",
+    "term": "environment",
+    "transcription": "/ɪnˈvaɪrənmənt/",
+    "translation": "окружающая среда",
+    "example": "We should protect the environment for future generations.",
+    "level": "B1"
+  },
+  {
+    "id": "expect",
+    "term": "expect",
+    "transcription": "/ɪkˈspekt/",
+    "translation": "ожидать",
+    "example": "I expect the parcel to arrive today.",
+    "level": "B1"
+  },
+  {
+    "id": "experience",
+    "term": "experience",
+    "transcription": "/ɪkˈspɪəriəns/",
+    "translation": "опыт",
+    "example": "She has years of experience in teaching.",
+    "level": "B1"
+  },
+  {
+    "id": "explain",
+    "term": "explain",
+    "transcription": "/ɪkˈspleɪn/",
+    "translation": "объяснять",
+    "example": "Could you explain the rule once more?",
+    "level": "B1"
+  },
+  {
+    "id": "familiar",
+    "term": "familiar",
+    "transcription": "/fəˈmɪliə/",
+    "translation": "знакомый",
+    "example": "The song sounds familiar, but I forget its name.",
+    "level": "B1"
+  },
+  {
+    "id": "improve",
+    "term": "improve",
+    "transcription": "/ɪmˈpruːv/",
+    "translation": "улучшать",
+    "example": "Reading every day will improve your vocabulary.",
+    "level": "B1"
+  },
+  {
+    "id": "include",
+    "term": "include",
+    "transcription": "/ɪnˈkluːd/",
+    "translation": "включать",
+    "example": "The price includes breakfast and free parking.",
+    "level": "B1"
+  },
+  {
+    "id": "instead",
+    "term": "instead",
+    "transcription": "/ɪnˈsted/",
+    "translation": "вместо",
+    "example": "We stayed home instead of going out.",
+    "level": "B1"
+  },
+  {
+    "id": "manage",
+    "term": "manage",
+    "transcription": "/ˈmænɪdʒ/",
+    "translation": "справляться",
+    "example": "She managed to finish everything before noon.",
+    "level": "B1"
+  },
+  {
+    "id": "mention",
+    "term": "mention",
+    "transcription": "/ˈmenʃn/",
+    "translation": "упоминать",
+    "example": "He mentioned your name during the meeting.",
+    "level": "B1"
+  },
+  {
+    "id": "notice",
+    "term": "notice",
+    "transcription": "/ˈnəʊtɪs/",
+    "translation": "замечать",
+    "example": "I noticed a small mistake in the invoice.",
+    "level": "B1"
+  },
+  {
+    "id": "offer",
+    "term": "offer",
+    "transcription": "/ˈɒfə/",
+    "translation": "предлагать",
+    "example": "They offered us a discount on the room.",
+    "level": "B1"
+  },
+  {
+    "id": "opportunity",
+    "term": "opportunity",
+    "transcription": "/ˌɒpəˈtjuːnəti/",
+    "translation": "возможность",
+    "example": "This job is a great opportunity for her.",
+    "level": "B1"
+  },
+  {
+    "id": "prefer",
+    "term": "prefer",
+    "transcription": "/prɪˈfɜː/",
+    "translation": "предпочитать",
+    "example": "I prefer tea to coffee in the evening.",
+    "level": "B1"
+  },
+  {
+    "id": "prepare",
+    "term": "prepare",
+    "transcription": "/prɪˈpeə/",
+    "translation": "готовить",
+    "example": "We prepared dinner for six guests.",
+    "level": "B1"
+  },
+  {
+    "id": "prevent",
+    "term": "prevent",
+    "transcription": "/prɪˈvent/",
+    "translation": "предотвращать",
+    "example": "Good sleep can prevent many health problems.",
+    "level": "B1"
+  },
+  {
+    "id": "probably",
+    "term": "probably",
+    "transcription": "/ˈprɒbəbli/",
+    "translation": "вероятно",
+    "example": "He will probably call you after lunch.",
+    "level": "B1"
+  },
+  {
+    "id": "provide",
+    "term": "provide",
+    "transcription": "/prəˈvaɪd/",
+    "translation": "обеспечивать",
+    "example": "The hotel provides towels and clean sheets.",
+    "level": "B1"
+  },
+  {
+    "id": "realise",
+    "term": "realise",
+    "transcription": "/ˈrɪəlaɪz/",
+    "translation": "осознавать",
+    "example": "I realised I had left my keys at home.",
+    "level": "B1"
+  },
+  {
+    "id": "recommend",
+    "term": "recommend",
+    "transcription": "/ˌrekəˈmend/",
+    "translation": "рекомендовать",
+    "example": "Can you recommend a quiet place to eat?",
+    "level": "B1"
+  },
+  {
+    "id": "reduce",
+    "term": "reduce",
+    "transcription": "/rɪˈdjuːs/",
+    "translation": "сокращать",
+    "example": "The shop reduced its prices for the weekend.",
+    "level": "B1"
+  },
+  {
+    "id": "remind",
+    "term": "remind",
+    "transcription": "/rɪˈmaɪnd/",
+    "translation": "напоминать",
+    "example": "Please remind me to send that email.",
+    "level": "B1"
+  },
+  {
+    "id": "require",
+    "term": "require",
+    "transcription": "/rɪˈkwaɪə/",
+    "translation": "требовать",
+    "example": "This task requires a lot of patience.",
+    "level": "B1"
+  },
+  {
+    "id": "responsible",
+    "term": "responsible",
+    "transcription": "/rɪˈspɒnsəbl/",
+    "translation": "ответственный",
+    "example": "She is responsible for the new project.",
+    "level": "B1"
+  },
+  {
+    "id": "similar",
+    "term": "similar",
+    "transcription": "/ˈsɪmələ/",
+    "translation": "похожий",
+    "example": "Our opinions are similar on most topics.",
+    "level": "B1"
+  },
+  {
+    "id": "suggest",
+    "term": "suggest",
+    "transcription": "/səˈdʒest/",
+    "translation": "предлагать",
+    "example": "I suggest taking the earlier train.",
+    "level": "B1"
+  },
+  {
+    "id": "support",
+    "term": "support",
+    "transcription": "/səˈpɔːt/",
+    "translation": "поддерживать",
+    "example": "My friends supported me during a hard month.",
+    "level": "B1"
+  },
+  {
+    "id": "unless",
+    "term": "unless",
+    "transcription": "/ənˈles/",
+    "translation": "если не",
+    "example": "We will walk unless it starts raining.",
+    "level": "B1"
+  },
+  {
+    "id": "variety",
+    "term": "variety",
+    "transcription": "/vəˈraɪəti/",
+    "translation": "разнообразие",
+    "example": "The menu offers a wide variety of dishes.",
+    "level": "B1"
+  },
+  {
+    "id": "accurate",
+    "term": "accurate",
+    "transcription": "/ˈækjərət/",
+    "translation": "точный",
+    "example": "The weather forecast was surprisingly accurate.",
+    "level": "B1"
+  },
+  {
+    "id": "acknowledge",
+    "term": "acknowledge",
+    "transcription": "/əkˈnɒlɪdʒ/",
+    "translation": "признавать",
+    "example": "She acknowledged the mistake and apologised.",
+    "level": "B2"
+  },
+  {
+    "id": "adapt",
+    "term": "adapt",
+    "transcription": "/əˈdæpt/",
+    "translation": "адаптироваться",
+    "example": "It takes time to adapt to a new city.",
+    "level": "B1"
+  },
+  {
+    "id": "adequate",
+    "term": "adequate",
+    "transcription": "/ˈædɪkwət/",
+    "translation": "достаточный",
+    "example": "The room had adequate light for reading.",
+    "level": "B2"
+  },
+  {
+    "id": "ambiguous",
+    "term": "ambiguous",
+    "transcription": "/æmˈbɪɡjuəs/",
+    "translation": "двусмысленный",
+    "example": "His answer was ambiguous, so we asked again.",
+    "level": "B2"
+  },
+  {
+    "id": "anticipate",
+    "term": "anticipate",
+    "transcription": "/ænˈtɪsɪpeɪt/",
+    "translation": "предвидеть",
+    "example": "We anticipate a busy week before the holiday.",
+    "level": "B2"
+  },
+  {
+    "id": "apparent",
+    "term": "apparent",
+    "transcription": "/əˈpærənt/",
+    "translation": "очевидный",
+    "example": "It soon became apparent that we were lost.",
+    "level": "B2"
+  },
+  {
+    "id": "appreciate",
+    "term": "appreciate",
+    "transcription": "/əˈpriːʃieɪt/",
+    "translation": "ценить",
+    "example": "I really appreciate your help with the move.",
+    "level": "B1"
+  },
+  {
+    "id": "approach",
+    "term": "approach",
+    "transcription": "/əˈprəʊtʃ/",
+    "translation": "подход",
+    "example": "We need a different approach to this problem.",
+    "level": "B1"
+  },
+  {
+    "id": "appropriate",
+    "term": "appropriate",
+    "transcription": "/əˈprəʊpriət/",
+    "translation": "подходящий",
+    "example": "Wear appropriate clothes for the interview.",
+    "level": "B2"
+  },
+  {
+    "id": "assume",
+    "term": "assume",
+    "transcription": "/əˈsjuːm/",
+    "translation": "предполагать",
+    "example": "I assume the meeting starts at nine.",
+    "level": "B1"
+  },
+  {
+    "id": "attitude",
+    "term": "attitude",
+    "transcription": "/ˈætɪtjuːd/",
+    "translation": "отношение",
+    "example": "Her positive attitude changed the whole team.",
+    "level": "B1"
+  },
+  {
+    "id": "available",
+    "term": "available",
+    "transcription": "/əˈveɪləbl/",
+    "translation": "доступный",
+    "example": "The doctor is available after four today.",
+    "level": "B1"
+  },
+  {
+    "id": "aware",
+    "term": "aware",
+    "transcription": "/əˈweə/",
+    "translation": "осведомлённый",
+    "example": "Are you aware of the new rules?",
+    "level": "B1"
+  },
+  {
+    "id": "barely",
+    "term": "barely",
+    "transcription": "/ˈbeəli/",
+    "translation": "едва",
+    "example": "I could barely hear him on the phone.",
+    "level": "B2"
+  },
+  {
+    "id": "beneficial",
+    "term": "beneficial",
+    "transcription": "/ˌbenɪˈfɪʃl/",
+    "translation": "полезный",
+    "example": "A short walk after lunch is beneficial.",
+    "level": "B2"
+  },
+  {
+    "id": "cautious",
+    "term": "cautious",
+    "transcription": "/ˈkɔːʃəs/",
+    "translation": "осторожный",
+    "example": "Be cautious when you share personal details.",
+    "level": "B2"
+  },
+  {
+    "id": "circumstance",
+    "term": "circumstance",
+    "transcription": "/ˈsɜːkəmstəns/",
+    "translation": "обстоятельство",
+    "example": "Under these circumstances, we should wait.",
+    "level": "B2"
+  },
+  {
+    "id": "coherent",
+    "term": "coherent",
+    "transcription": "/kəʊˈhɪərənt/",
+    "translation": "связный",
+    "example": "The report needs a more coherent structure.",
+    "level": "B2"
+  },
+  {
+    "id": "commit",
+    "term": "commit",
+    "transcription": "/kəˈmɪt/",
+    "translation": "обязаться",
+    "example": "The company committed to reducing its waste.",
+    "level": "B2"
+  },
+  {
+    "id": "compelling",
+    "term": "compelling",
+    "transcription": "/kəmˈpelɪŋ/",
+    "translation": "убедительный",
+    "example": "She gave a compelling reason to stay.",
+    "level": "B2"
+  },
+  {
+    "id": "complicated",
+    "term": "complicated",
+    "transcription": "/ˈkɒmplɪkeɪtɪd/",
+    "translation": "сложный",
+    "example": "The instructions were more complicated than expected.",
+    "level": "B1"
+  },
+  {
+    "id": "consequence",
+    "term": "consequence",
+    "transcription": "/ˈkɒnsɪkwəns/",
+    "translation": "последствие",
+    "example": "Every decision has a consequence for the team.",
+    "level": "B2"
+  },
+  {
+    "id": "consistent",
+    "term": "consistent",
+    "transcription": "/kənˈsɪstənt/",
+    "translation": "последовательный",
+    "example": "His results are consistent across all tests.",
+    "level": "B2"
+  },
+  {
+    "id": "convince",
+    "term": "convince",
+    "transcription": "/kənˈvɪns/",
+    "translation": "убеждать",
+    "example": "She convinced me to try the course.",
+    "level": "B1"
+  },
+  {
+    "id": "crucial",
+    "term": "crucial",
+    "transcription": "/ˈkruːʃl/",
+    "translation": "решающий",
+    "example": "Sleep is crucial for clear thinking.",
+    "level": "B2"
+  },
+  {
+    "id": "deliberate",
+    "term": "deliberate",
+    "transcription": "/dɪˈlɪbərət/",
+    "translation": "намеренный",
+    "example": "The delay was deliberate, not accidental.",
+    "level": "B2"
+  },
+  {
+    "id": "demonstrate",
+    "term": "demonstrate",
+    "transcription": "/ˈdemənstreɪt/",
+    "translation": "демонстрировать",
+    "example": "The teacher demonstrated the exercise step by step.",
+    "level": "B2"
+  },
+  {
+    "id": "determine",
+    "term": "determine",
+    "transcription": "/dɪˈtɜːmɪn/",
+    "translation": "определять",
+    "example": "We must determine the cause of the error.",
+    "level": "B2"
+  },
+  {
+    "id": "distinguish",
+    "term": "distinguish",
+    "transcription": "/dɪˈstɪŋɡwɪʃ/",
+    "translation": "различать",
+    "example": "Can you distinguish between the two sounds?",
+    "level": "B2"
+  },
+  {
+    "id": "efficient",
+    "term": "efficient",
+    "transcription": "/ɪˈfɪʃnt/",
+    "translation": "эффективный",
+    "example": "The new system is faster and more efficient.",
+    "level": "B1"
+  },
+  {
+    "id": "eliminate",
+    "term": "eliminate",
+    "transcription": "/ɪˈlɪmɪneɪt/",
+    "translation": "устранять",
+    "example": "We eliminated the extra steps from the process.",
+    "level": "B2"
+  },
+  {
+    "id": "emphasize",
+    "term": "emphasize",
+    "transcription": "/ˈemfəsaɪz/",
+    "translation": "подчёркивать",
+    "example": "He emphasised the importance of small habits.",
+    "level": "B2"
+  },
+  {
+    "id": "essential",
+    "term": "essential",
+    "transcription": "/ɪˈsenʃl/",
+    "translation": "существенный",
+    "example": "Water is essential for every living thing.",
+    "level": "B1"
+  },
+  {
+    "id": "evaluate",
+    "term": "evaluate",
+    "transcription": "/ɪˈvæljueɪt/",
+    "translation": "оценивать",
+    "example": "We will evaluate the results next month.",
+    "level": "B2"
+  },
+  {
+    "id": "evidence",
+    "term": "evidence",
+    "transcription": "/ˈevɪdəns/",
+    "translation": "доказательство",
+    "example": "There is no evidence to support that claim.",
+    "level": "B2"
+  },
+  {
+    "id": "exaggerate",
+    "term": "exaggerate",
+    "transcription": "/ɪɡˈzædʒəreɪt/",
+    "translation": "преувеличивать",
+    "example": "People often exaggerate how busy they are.",
+    "level": "B2"
+  },
+  {
+    "id": "flexible",
+    "term": "flexible",
+    "transcription": "/ˈfleksəbl/",
+    "translation": "гибкий",
+    "example": "Our schedule is flexible on Fridays.",
+    "level": "B1"
+  },
+  {
+    "id": "frequent",
+    "term": "frequent",
+    "transcription": "/ˈfriːkwənt/",
+    "translation": "частый",
+    "example": "Frequent breaks help me stay focused.",
+    "level": "B1"
+  },
+  {
+    "id": "genuine",
+    "term": "genuine",
+    "transcription": "/ˈdʒenjuɪn/",
+    "translation": "подлинный",
+    "example": "Her interest in the topic seems genuine.",
+    "level": "B2"
+  },
+  {
+    "id": "gradual",
+    "term": "gradual",
+    "transcription": "/ˈɡrædʒuəl/",
+    "translation": "постепенный",
+    "example": "The change was gradual but noticeable.",
+    "level": "B2"
+  },
+  {
+    "id": "hesitate",
+    "term": "hesitate",
+    "transcription": "/ˈhezɪteɪt/",
+    "translation": "колебаться",
+    "example": "Don't hesitate to ask if something is unclear.",
+    "level": "B1"
+  },
+  {
+    "id": "imply",
+    "term": "imply",
+    "transcription": "/ɪmˈplaɪ/",
+    "translation": "подразумевать",
+    "example": "His tone implied that he disagreed.",
+    "level": "B2"
+  },
+  {
+    "id": "inevitable",
+    "term": "inevitable",
+    "transcription": "/ɪnˈevɪtəbl/",
+    "translation": "неизбежный",
+    "example": "Some delays are inevitable during winter.",
+    "level": "B2"
+  },
+  {
+    "id": "insight",
+    "term": "insight",
+    "transcription": "/ˈɪnsaɪt/",
+    "translation": "понимание",
+    "example": "The book gave me a new insight into habits.",
+    "level": "B2"
+  },
+  {
+    "id": "intend",
+    "term": "intend",
+    "transcription": "/ɪnˈtend/",
+    "translation": "намереваться",
+    "example": "I intend to finish the course this year.",
+    "level": "B1"
+  },
+  {
+    "id": "maintain",
+    "term": "maintain",
+    "transcription": "/meɪnˈteɪn/",
+    "translation": "поддерживать",
+    "example": "It is hard to maintain a perfect routine.",
+    "level": "B2"
+  },
+  {
+    "id": "negotiate",
+    "term": "negotiate",
+    "transcription": "/nɪˈɡəʊʃieɪt/",
+    "translation": "вести переговоры",
+    "example": "They negotiated a better price for the flat.",
+    "level": "B2"
+  },
+  {
+    "id": "obvious",
+    "term": "obvious",
+    "transcription": "/ˈɒbviəs/",
+    "translation": "очевидный",
+    "example": "The solution seems obvious once you see it.",
+    "level": "B1"
+  },
+  {
+    "id": "persuade",
+    "term": "persuade",
+    "transcription": "/pəˈsweɪd/",
+    "translation": "убеждать",
+    "example": "He persuaded his brother to join the trip.",
+    "level": "B2"
+  },
+  {
+    "id": "accommodate",
+    "term": "accommodate",
+    "transcription": "/əˈkɒmədeɪt/",
+    "translation": "размещать",
+    "example": "The hall can accommodate two hundred guests.",
+    "level": "B2"
+  },
+  {
+    "id": "accumulate",
+    "term": "accumulate",
+    "transcription": "/əˈkjuːmjəleɪt/",
+    "translation": "накапливать",
+    "example": "Dust tends to accumulate behind the bookshelf.",
+    "level": "B2"
+  },
+  {
+    "id": "advocate",
+    "term": "advocate",
+    "transcription": "/ˈædvəkeɪt/",
+    "translation": "выступать за",
+    "example": "She advocates a shorter working week.",
+    "level": "B2"
+  },
+  {
+    "id": "alleviate",
+    "term": "alleviate",
+    "transcription": "/əˈliːvieɪt/",
+    "translation": "облегчать",
+    "example": "A warm bath can alleviate muscle pain.",
+    "level": "B2"
+  },
+  {
+    "id": "arbitrary",
+    "term": "arbitrary",
+    "transcription": "/ˈɑːbɪtrəri/",
+    "translation": "произвольный",
+    "example": "The deadline felt arbitrary and unfair.",
+    "level": "B2"
+  },
+  {
+    "id": "assess",
+    "term": "assess",
+    "transcription": "/əˈses/",
+    "translation": "оценивать",
+    "example": "We need to assess the risks first.",
+    "level": "B2"
+  },
+  {
+    "id": "assumption",
+    "term": "assumption",
+    "transcription": "/əˈsʌmpʃn/",
+    "translation": "предположение",
+    "example": "His plan rests on a false assumption.",
+    "level": "B2"
+  },
+  {
+    "id": "attribute",
+    "term": "attribute",
+    "transcription": "/əˈtrɪbjuːt/",
+    "translation": "приписывать",
+    "example": "She attributes her success to steady practice.",
+    "level": "B2"
+  },
+  {
+    "id": "bias",
+    "term": "bias",
+    "transcription": "/ˈbaɪəs/",
+    "translation": "предвзятость",
+    "example": "The survey showed a clear bias in the sample.",
+    "level": "B2"
+  },
+  {
+    "id": "collaborate",
+    "term": "collaborate",
+    "transcription": "/kəˈlæbəreɪt/",
+    "translation": "сотрудничать",
+    "example": "Two teams collaborated on the final design.",
+    "level": "B2"
+  },
+  {
+    "id": "comprehensive",
+    "term": "comprehensive",
+    "transcription": "/ˌkɒmprɪˈhensɪv/",
+    "translation": "всесторонний",
+    "example": "The guide offers comprehensive advice for beginners.",
+    "level": "B2"
+  },
+  {
+    "id": "compromise",
+    "term": "compromise",
+    "transcription": "/ˈkɒmprəmaɪz/",
+    "translation": "компромисс",
+    "example": "Both sides accepted a reasonable compromise.",
+    "level": "B2"
+  },
+  {
+    "id": "contradict",
+    "term": "contradict",
+    "transcription": "/ˌkɒntrəˈdɪkt/",
+    "translation": "противоречить",
+    "example": "The new data contradicts the earlier report.",
+    "level": "B2"
+  },
+  {
+    "id": "controversial",
+    "term": "controversial",
+    "transcription": "/ˌkɒntrəˈvɜːʃl/",
+    "translation": "спорный",
+    "example": "The proposal remains controversial among residents.",
+    "level": "B2"
+  },
+  {
+    "id": "convey",
+    "term": "convey",
+    "transcription": "/kənˈveɪ/",
+    "translation": "передавать",
+    "example": "A short email can convey the main point.",
+    "level": "B2"
+  },
+  {
+    "id": "credible",
+    "term": "credible",
+    "transcription": "/ˈkredəbl/",
+    "translation": "заслуживающий доверия",
+    "example": "We need a credible source for that number.",
+    "level": "B2"
+  },
+  {
+    "id": "deteriorate",
+    "term": "deteriorate",
+    "transcription": "/dɪˈtɪəriəreɪt/",
+    "translation": "ухудшаться",
+    "example": "His health began to deteriorate last winter.",
+    "level": "B2"
+  },
+  {
+    "id": "dilemma",
+    "term": "dilemma",
+    "transcription": "/dɪˈlemə/",
+    "translation": "дилемма",
+    "example": "She faced a dilemma between work and family.",
+    "level": "B2"
+  },
+  {
+    "id": "diminish",
+    "term": "diminish",
+    "transcription": "/dɪˈmɪnɪʃ/",
+    "translation": "уменьшать",
+    "example": "The noise began to diminish after midnight.",
+    "level": "B2"
+  },
+  {
+    "id": "discretion",
+    "term": "discretion",
+    "transcription": "/dɪˈskreʃn/",
+    "translation": "усмотрение",
+    "example": "Use your discretion when choosing the menu.",
+    "level": "B2"
+  },
+  {
+    "id": "diverse",
+    "term": "diverse",
+    "transcription": "/daɪˈvɜːs/",
+    "translation": "разнообразный",
+    "example": "The city has a diverse and lively population.",
+    "level": "B2"
+  },
+  {
+    "id": "elaborate",
+    "term": "elaborate",
+    "transcription": "/ɪˈlæbərət/",
+    "translation": "подробный",
+    "example": "He gave an elaborate explanation of the process.",
+    "level": "B2"
+  },
+  {
+    "id": "enhance",
+    "term": "enhance",
+    "transcription": "/ɪnˈhɑːns/",
+    "translation": "улучшать",
+    "example": "Good lighting can enhance a small room.",
+    "level": "B2"
+  },
+  {
+    "id": "entail",
+    "term": "entail",
+    "transcription": "/ɪnˈteɪl/",
+    "translation": "влечь за собой",
+    "example": "The role entails a lot of travel.",
+    "level": "B2"
+  },
+  {
+    "id": "exploit",
+    "term": "exploit",
+    "transcription": "/ɪkˈsplɔɪt/",
+    "translation": "использовать",
+    "example": "Some companies exploit cheap labour abroad.",
+    "level": "B2"
+  },
+  {
+    "id": "facilitate",
+    "term": "facilitate",
+    "transcription": "/fəˈsɪlɪteɪt/",
+    "translation": "облегчать",
+    "example": "The app facilitates contact between neighbours.",
+    "level": "B2"
+  },
+  {
+    "id": "feasible",
+    "term": "feasible",
+    "transcription": "/ˈfiːzəbl/",
+    "translation": "осуществимый",
+    "example": "Is it feasible to finish the work by Friday?",
+    "level": "B2"
+  },
+  {
+    "id": "fluctuate",
+    "term": "fluctuate",
+    "transcription": "/ˈflʌktʃueɪt/",
+    "translation": "колебаться",
+    "example": "Energy prices fluctuate throughout the year.",
+    "level": "B2"
+  },
+  {
+    "id": "fundamental",
+    "term": "fundamental",
+    "transcription": "/ˌfʌndəˈmentl/",
+    "translation": "основополагающий",
+    "example": "Trust is fundamental to any partnership.",
+    "level": "B2"
+  },
+  {
+    "id": "hierarchy",
+    "term": "hierarchy",
+    "transcription": "/ˈhaɪərɑːki/",
+    "translation": "иерархия",
+    "example": "The company has a flat hierarchy.",
+    "level": "B2"
+  },
+  {
+    "id": "hypothesis",
+    "term": "hypothesis",
+    "transcription": "/haɪˈpɒθəsɪs/",
+    "translation": "гипотеза",
+    "example": "The experiment supported her original hypothesis.",
+    "level": "B2"
+  },
+  {
+    "id": "implement",
+    "term": "implement",
+    "transcription": "/ˈɪmplɪment/",
+    "translation": "внедрять",
+    "example": "We will implement the changes next quarter.",
+    "level": "B2"
+  },
+  {
+    "id": "incentive",
+    "term": "incentive",
+    "transcription": "/ɪnˈsentɪv/",
+    "translation": "стимул",
+    "example": "Bonuses give staff an incentive to improve.",
+    "level": "B2"
+  },
+  {
+    "id": "incorporate",
+    "term": "incorporate",
+    "transcription": "/ɪnˈkɔːpəreɪt/",
+    "translation": "включать",
+    "example": "The design incorporates several smart details.",
+    "level": "B2"
+  },
+  {
+    "id": "infrastructure",
+    "term": "infrastructure",
+    "transcription": "/ˈɪnfrəstrʌktʃə/",
+    "translation": "инфраструктура",
+    "example": "The city invested heavily in public infrastructure.",
+    "level": "B2"
+  },
+  {
+    "id": "inherent",
+    "term": "inherent",
+    "transcription": "/ɪnˈhɪərənt/",
+    "translation": "присущий",
+    "example": "There is an inherent risk in every investment.",
+    "level": "B2"
+  },
+  {
+    "id": "integrate",
+    "term": "integrate",
+    "transcription": "/ˈɪntɪɡreɪt/",
+    "translation": "интегрировать",
+    "example": "The tool integrates well with existing systems.",
+    "level": "B2"
+  },
+  {
+    "id": "intervene",
+    "term": "intervene",
+    "transcription": "/ˌɪntəˈviːn/",
+    "translation": "вмешиваться",
+    "example": "The teacher intervened before the argument grew.",
+    "level": "B2"
+  },
+  {
+    "id": "justify",
+    "term": "justify",
+    "transcription": "/ˈdʒʌstɪfaɪ/",
+    "translation": "оправдывать",
+    "example": "Nothing can justify such a rude reply.",
+    "level": "B2"
+  },
+  {
+    "id": "legitimate",
+    "term": "legitimate",
+    "transcription": "/lɪˈdʒɪtɪmət/",
+    "translation": "законный",
+    "example": "He had a legitimate reason to complain.",
+    "level": "B2"
+  },
+  {
+    "id": "mitigate",
+    "term": "mitigate",
+    "transcription": "/ˈmɪtɪɡeɪt/",
+    "translation": "смягчать",
+    "example": "Planting trees can mitigate summer heat.",
+    "level": "B2"
+  },
+  {
+    "id": "notion",
+    "term": "notion",
+    "transcription": "/ˈnəʊʃn/",
+    "translation": "понятие",
+    "example": "The notion of a perfect plan is misleading.",
+    "level": "B2"
+  },
+  {
+    "id": "perceive",
+    "term": "perceive",
+    "transcription": "/pəˈsiːv/",
+    "translation": "воспринимать",
+    "example": "People perceive silence in different ways.",
+    "level": "B2"
+  },
+  {
+    "id": "persist",
+    "term": "persist",
+    "transcription": "/pəˈsɪst/",
+    "translation": "упорствовать",
+    "example": "The problem will persist unless we act.",
+    "level": "B2"
+  },
+  {
+    "id": "phenomenon",
+    "term": "phenomenon",
+    "transcription": "/fəˈnɒmɪnən/",
+    "translation": "явление",
+    "example": "This weather phenomenon is rare in spring.",
+    "level": "B2"
+  },
+  {
+    "id": "plausible",
+    "term": "plausible",
+    "transcription": "/ˈplɔːzəbl/",
+    "translation": "правдоподобный",
+    "example": "Her explanation sounded plausible, so we agreed.",
+    "level": "B2"
+  },
+  {
+    "id": "prevail",
+    "term": "prevail",
+    "transcription": "/prɪˈveɪl/",
+    "translation": "преобладать",
+    "example": "Calm reasoning finally prevailed in the debate.",
+    "level": "B2"
+  },
+  {
+    "id": "profound",
+    "term": "profound",
+    "transcription": "/prəˈfaʊnd/",
+    "translation": "глубокий",
+    "example": "The trip had a profound effect on him.",
+    "level": "B2"
+  },
+  {
+    "id": "resilient",
+    "term": "resilient",
+    "transcription": "/rɪˈzɪliənt/",
+    "translation": "устойчивый",
+    "example": "Children are often more resilient than adults.",
+    "level": "B2"
+  },
+  {
+    "id": "scrutinise",
+    "term": "scrutinise",
+    "transcription": "/ˈskruːtənaɪz/",
+    "translation": "тщательно изучать",
+    "example": "The committee scrutinised every line of the budget.",
+    "level": "B2"
+  },
+  {
+    "id": "sustain",
+    "term": "sustain",
+    "transcription": "/səˈsteɪn/",
+    "translation": "поддерживать",
+    "example": "It is hard to sustain such a pace.",
+    "level": "B2"
+  }
+]
